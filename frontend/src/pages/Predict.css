@@ -1,0 +1,124 @@
+.predict-page { width: 100%; }
+
+.predict-header { margin-bottom: 24px; }
+.predict-header h2 { font-size: 22px; color: #e8eaf6; margin-bottom: 6px; }
+.predict-header p  { color: #9fa8da; font-size: 14px; }
+
+/* ── Form card ── */
+.predict-form {
+  background: #1e2235;
+  border: 1px solid #2c2f45;
+  border-radius: 12px;
+  padding: 24px;
+}
+
+/* ── Step tabs ── */
+.section-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid #2c2f45;
+  padding-bottom: 16px;
+}
+
+.stab {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: none;
+  border: 1px solid #2c2f45;
+  color: #9fa8da;
+  padding: 9px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: all 0.2s;
+}
+.stab:hover  { border-color: #6c63ff; color: #e8eaf6; }
+.stab.active { background: #6c63ff; border-color: #6c63ff; color: #fff; }
+.stab.done   { border-color: #43d19e33; color: #43d19e; }
+
+.step-num {
+  width: 20px; height: 20px;
+  border-radius: 50%;
+  background: #2c2f45;
+  color: #9fa8da;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 11px; font-weight: 700; flex-shrink: 0;
+}
+.stab.active .step-num { background: rgba(255,255,255,0.25); color: #fff; }
+.stab.done   .step-num { background: #43d19e22; color: #43d19e; }
+
+/* ── Fields grid ── */
+.ctx-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 18px;
+}
+
+.ctx-field label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 4px;
+}
+.ctx-icon  { font-size: 16px; }
+.ctx-label { font-size: 13px; font-weight: 600; color: #c5cae9; }
+.ctx-desc  { display: block; font-size: 11px; color: #555a7a; margin-bottom: 6px; line-height: 1.4; }
+
+.ctx-field input,
+.ctx-field select {
+  width: 100%;
+  padding: 10px 12px;
+  background: #0f1117;
+  border: 1px solid #2c2f45;
+  border-radius: 8px;
+  color: #e8eaf6;
+  font-size: 13px;
+  transition: border-color 0.2s;
+  appearance: none;
+}
+.ctx-field input:focus,
+.ctx-field select:focus { outline: none; border-color: #6c63ff; }
+.ctx-field select option { background: #1e2235; }
+
+/* ── Bottom nav row ── */
+.ctx-next {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin-top: 8px;
+  gap: 10px;
+}
+
+.btn-next {
+  padding: 11px 28px;
+  background: linear-gradient(135deg, #6c63ff, #5a52d5);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+.btn-next:hover    { opacity: 0.9; }
+.btn-next:disabled { opacity: 0.6; cursor: not-allowed; }
+
+.btn-reset {
+  padding: 11px 18px;
+  background: none;
+  border: 1px solid #2c2f45;
+  color: #9fa8da;
+  border-radius: 8px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.btn-reset:hover { border-color: #9fa8da; color: #e8eaf6; }
+
+@media (max-width: 600px) {
+  .section-tabs { flex-direction: column; }
+  .ctx-grid { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,29 @@
+.charts-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  margin-bottom: 32px;
+}
+
+.chart-card {
+  background: #1e2235;
+  border: 1px solid #2c2f45;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.chart-card h3 {
+  font-size: 15px;
+  color: #9fa8da;
+  margin-bottom: 16px;
+  font-weight: 500;
+}
+
+.chart-wide {
+  grid-column: span 2;
+}
+
+@media (max-width: 768px) {
+  .charts-grid { grid-template-columns: 1fr; }
+  .chart-wide { grid-column: span 1; }
+}
